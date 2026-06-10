@@ -1,0 +1,19 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: rgba(var(--badge-color, 232, 93, 4), 0.15);
+  color: var(--badge-color, var(--color-primary));
+  border: 1px solid rgba(var(--badge-color, 232, 93, 4), 0.3);
+}
+
+.default {
+  background: var(--color-primary-dim);
+  color: var(--color-primary);
+  border: 1px solid rgba(232, 93, 4, 0.3);
+}
